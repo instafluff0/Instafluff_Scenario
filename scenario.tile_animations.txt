@@ -226,13 +226,13 @@ resource_type           = Furs
 direction               = southwest
 show_in_day_night_hours = 18-6
 
-#Animation
-name     = DestructInitial
-ini_path = Destruction\DestructInitial.INI
-type     = destruct-initial
-
-#Animation
-name     = DestructAfter
-ini_path = Destruction\DestructAfter.INI
-type     = destruct-after
-y_offset = 45
+; #Animation
+; name     = DestructInitial
+; ini_path = Destruction\DestructInitial.INI
+; type     = destruct-initial
+; 
+; #Animation
+; name     = DestructAfter
+; ini_path = Destruction\DestructAfter.INI
+; type     = destruct-after
+; y_offset = 45
